@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 153
-- notifications: maintenance and dependency updates (2026-12-01 07:36)
+## Sprint 154
+- notifications: maintenance and dependency updates (2026-12-01 13:39)
